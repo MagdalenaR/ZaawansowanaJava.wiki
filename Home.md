@@ -4,8 +4,8 @@
 Aplikacja okienkowa służąca do przedstawiania statystyk, opartych na przeglądaniu i parsowaniu strony: www.imdb.com.
 
 ## Funkcjonalności:
-*  wyświetlenie wykresu, pokazującego najczęściej występujące gatunki wśród najbardziej popularnych filmów;
-*  wyświetlenie najwyżej ocenionych filmów aktora podanego przez użytkownika;
-*  wyświetlenie danych aktorów urodzonych w podanej przez użytkownika dacie;
-*  wyświetlenie średniej ilości głosów, oddanych na 50 najwyżej ocenionych filmów, z podanego przez użytkownika gatunku;
-*  wyświetlenie wykresu, pokazującego ilość aktorów w danych przedziałach wiekowych;
+* wyświetlanie wykresu, pokazującego najczęściej występujące gatunki wsród najpopularniejszych filmów oraz wypisanie informacji o ilości ich wystąpień i procentowym udziale każdego z nich;
+*  wyświetlanie wykresu, pokazującego podaną przez użytkownika ilość najwyżej ocenianych filmów aktora podanego przez użytkownika;
+*  wyświetlanie danych aktorów, urodzonych w podanej przez użytkownika dacie;
+*  wyświetlanie średniej ilości głosów, oddanych na najwyżej oceniane filmy, z podanego przez użytkownika gatunku;
+*  wyświetlanie wykresu, pokazującego ilość najbardziej popularnych aktorów, w danych przedziałach wiekowych;
